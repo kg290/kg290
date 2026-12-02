@@ -22,14 +22,12 @@ I study computer science at VIT Pune (B.Tech, 2023–2027). I build backend syst
 
 ## Tech Stack
 
-| Area | Technologies |
-| --- | --- |
-| **Languages** | Python, Java, C/C++, TypeScript, SQL<br><img src="https://skillicons.dev/icons?i=python,java,cpp,typescript&theme=dark" height="24" alt=""> |
-| **Backend** | FastAPI, Spring Boot, REST APIs<br><img src="https://skillicons.dev/icons?i=fastapi,spring&theme=dark" height="24" alt=""> |
-| **Databases** | PostgreSQL, MongoDB<br><img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" height="24" alt=""> |
-| **Machine learning** | PyTorch, TensorFlow, OpenCV, NLP, computer vision<br><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" height="24" alt=""> |
-| **Developer tools** | Git, GitHub, VS Code<br><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="24" alt=""> |
-| **Infrastructure** | Docker, Linux, CI/CD, automation<br><img src="https://skillicons.dev/icons?i=docker,linux&theme=dark" height="24" alt=""> |
+**Languages** <img src="https://skillicons.dev/icons?i=python,java,cpp,rust,typescript&theme=dark" height="18" alt=""> · Python, Java, C/C++, Rust, TypeScript, SQL<br>
+**Backend** <img src="https://skillicons.dev/icons?i=fastapi,spring&theme=dark" height="18" alt=""> · FastAPI, Spring Boot, REST APIs<br>
+**Databases** <img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" height="18" alt=""> · PostgreSQL, MongoDB<br>
+**Machine learning** <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" height="18" alt=""> · PyTorch, TensorFlow, OpenCV, NLP, computer vision<br>
+**Developer tools** <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="18" alt=""> · Git, GitHub, VS Code<br>
+**Infrastructure** <img src="https://skillicons.dev/icons?i=docker,linux&theme=dark" height="18" alt=""> · Docker, Linux, CI/CD, automation
 
 ## Research
 
