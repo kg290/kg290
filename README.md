@@ -5,6 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3200&pause=1400&color=FFFFFF&center=true&vCenter=true&repeat=true&width=650&height=36&lines=shipping+systems+that+actually+work;3+published+papers;software+%C2%B7+security+%C2%B7+ML+%C2%B7+backend+%C2%B7+experimentation;build+widely.+ship+cleanly.+stay+curious." alt="Typing SVG" />
 
 <a href="https://github.com/kg290"><img src="https://img.shields.io/badge/GitHub-kg290-6c5ce7?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=0d1117"/></a>&nbsp;
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Akg290&amp;type=pullrequests"><img src="https://img.shields.io/badge/Open%20Source-Merged%20PRs-8957e5?style=for-the-badge&amp;logo=opensourceinitiative&amp;logoColor=ffffff&amp;labelColor=0d1117" alt="Open Source: all my merged public pull requests"/></a>&nbsp;
 <a href="https://linkedin.com/in/karnajeet-gosavi-0797452bb"><img src="https://img.shields.io/badge/LinkedIn-Connect-22d3ee?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=0d1117"/></a>&nbsp;
 <a href="mailto:karnajeet.gosavi23@vit.edu"><img src="https://img.shields.io/badge/Email-Contact-ec4899?style=for-the-badge&logo=gmail&logoColor=ffffff&labelColor=0d1117"/></a>
 
