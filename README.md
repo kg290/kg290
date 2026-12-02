@@ -109,4 +109,6 @@ I study computer science at VIT Pune (B.Tech, 2023–2027). I build backend syst
 
 - **IEEE ICONAT 2025** · [Perspective-Powered Personalized News Aggregator](https://ieeexplore.ieee.org/document/11362604/)
 - **GIJET 2025** · [Smart Retail Shelf for Effective Inventory Management](https://thegrenze.com/index.php?display=page&view=journalabstract&absid=4066&id=8)
+- **SARC 2025** · [IoT Based Smart Water Quality Monitoring and Management System](https://digitalxplore.org/proceeding.php?pid=2937)
+- **WASET 2025 (conference program)** · [Real-Time GPU-Driven Visualization and Parametric Orbit Sonification of Iterated Complex Maps using OpenGL and Low-Latency Audio Synthesis](https://waset.org/conferences-in-june-2025-in-monte-carlo/program)
 - **IEEE ICCPCT 2024** · [A Comparative Study of Machine Learning Algorithms for Weather Prediction in India](https://ieeexplore.ieee.org/document/10673211/)
