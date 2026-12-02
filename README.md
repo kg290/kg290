@@ -29,12 +29,6 @@ I study computer science at VIT Pune (B.Tech, 2023–2027). I build backend syst
 **Developer tools** <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="18" alt=""> · Git, GitHub, VS Code<br>
 **Infrastructure** <img src="https://skillicons.dev/icons?i=docker,linux&theme=dark" height="18" alt=""> · Docker, Linux, CI/CD, automation
 
-## Research
-
-- **IEEE ICONAT 2025** · [Perspective-Powered Personalized News Aggregator](https://ieeexplore.ieee.org/document/11362604/)
-- **GIJET 2025** · [Smart Retail Shelf for Effective Inventory Management](https://thegrenze.com/index.php?display=page&view=journalabstract&absid=4066&id=8)
-- **IEEE ICCPCT 2024** · [A Comparative Study of Machine Learning Algorithms for Weather Prediction in India](https://ieeexplore.ieee.org/document/10673211/)
-
 ## Certifications
 
 | Issuer | Credential | Earned |
@@ -110,3 +104,9 @@ I study computer science at VIT Pune (B.Tech, 2023–2027). I build backend syst
 - **[Agile Final Project](https://github.com/karnagedam/agile-final-project)** [![GitHub stars](https://img.shields.io/github/stars/karnagedam/agile-final-project?style=flat&color=gold)](https://github.com/karnagedam/agile-final-project) - document project setup, add ignore rules and a contributor guide, update contributor guidelines, add the MIT license
 - **[Automated-Settlement-Reconciliation-System](https://github.com/sohamkanhe/Automated-Settlement-Reconciliation-System)** [![GitHub stars](https://img.shields.io/github/stars/sohamkanhe/Automated-Settlement-Reconciliation-System?style=flat&color=gold)](https://github.com/sohamkanhe/Automated-Settlement-Reconciliation-System) - Fix small dataset generation and preserve audit history on failure
 - **[Eldencare](https://github.com/THEXPO/Eldencare)** [![GitHub stars](https://img.shields.io/github/stars/THEXPO/Eldencare?style=flat&color=gold)](https://github.com/THEXPO/Eldencare) - limit demo authentication to explicit offline development
+
+## Research
+
+- **IEEE ICONAT 2025** · [Perspective-Powered Personalized News Aggregator](https://ieeexplore.ieee.org/document/11362604/)
+- **GIJET 2025** · [Smart Retail Shelf for Effective Inventory Management](https://thegrenze.com/index.php?display=page&view=journalabstract&absid=4066&id=8)
+- **IEEE ICCPCT 2024** · [A Comparative Study of Machine Learning Algorithms for Weather Prediction in India](https://ieeexplore.ieee.org/document/10673211/)
