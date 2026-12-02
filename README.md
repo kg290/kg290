@@ -20,17 +20,16 @@ I study computer science at VIT Pune (B.Tech, 2023–2027). I build backend syst
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=1000&color=A855F7&center=true&vCenter=true&repeat=true&width=500&height=30&lines=no+shortcuts.+no+half-measures.;build+it+right+or+don't+build+it.;curiosity-driven.+systems-minded.;ship+clean.+iterate+fast." alt="Typing SVG" />
 </div>
 
+## Tech Stack
 
-
-<div align="center">
-
-### Tech Stack
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,typescript,fastapi,spring,pytorch,tensorflow,opencv,postgres,mongodb,docker,git,github,linux,vscode&perline=8&theme=dark" alt="Tech Stack"/>
-
-`Python` · `Java` · `C/C++` · `TypeScript` · `SQL` · `FastAPI` · `Spring Boot` · `PostgreSQL` · `MongoDB` · `REST APIs` · `PyTorch` · `TensorFlow` · `OpenCV` · `NLP` · `Computer Vision` · `Docker` · `Git` · `Linux` · `CI/CD` · `Automation`
-
-</div>
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Python, Java, C/C++, TypeScript, SQL<br><img src="https://skillicons.dev/icons?i=python,java,cpp,typescript&theme=dark" height="24" alt=""> |
+| **Backend** | FastAPI, Spring Boot, REST APIs<br><img src="https://skillicons.dev/icons?i=fastapi,spring&theme=dark" height="24" alt=""> |
+| **Databases** | PostgreSQL, MongoDB<br><img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" height="24" alt=""> |
+| **Machine learning** | PyTorch, TensorFlow, OpenCV, NLP, computer vision<br><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" height="24" alt=""> |
+| **Developer tools** | Git, GitHub, VS Code<br><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="24" alt=""> |
+| **Infrastructure** | Docker, Linux, CI/CD, automation<br><img src="https://skillicons.dev/icons?i=docker,linux&theme=dark" height="24" alt=""> |
 
 ## Research
 
