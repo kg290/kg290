@@ -54,17 +54,3 @@ I study computer science at VIT Pune (B.Tech, 2023–2027). I build backend syst
 </picture>
 
 </div>
-
-
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=15&duration=4000&pause=2000&color=9CA3AF&center=true&vCenter=true&repeat=true&width=480&height=28&lines=open+to+engineering+roles+and+research+collaborations;always+building+something+%E2%80%94+let's+connect" alt="Typing SVG" />
-
-<a href="https://github.com/kg290"><img src="https://img.shields.io/badge/GitHub-kg290-6c5ce7?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=0d1117"/></a>&nbsp;
-<a href="https://linkedin.com/in/karnajeet-gosavi-0797452bb"><img src="https://img.shields.io/badge/LinkedIn-Connect-22d3ee?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=0d1117"/></a>&nbsp;
-<a href="mailto:karnajeet.gosavi23@vit.edu"><img src="https://img.shields.io/badge/Email-Contact-ec4899?style=for-the-badge&logo=gmail&logoColor=ffffff&labelColor=0d1117"/></a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,20:1a1a2e,40:16213e,60:0f3460,80:533483,100:0d1117&height=120&section=footer&animation=fadeIn" width="100%"/>
